@@ -1,0 +1,4 @@
+interface:
+  display_name: "DID 稳健性检验"
+  short_description: "从八类质疑出发，检查分批政策评估的样本、方法与推断并生成结果表"
+  default_prompt: "请用 $did-robustness 核查我的基准回归，运行适用的检验并解释变化。"

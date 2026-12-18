@@ -1,0 +1,38 @@
+# 社科之家 · 实证研究 Skills
+
+面向经管和社会科学实证研究的 5 款独立技能，覆盖研究设计、估计结果复核和论文写作。每款都附有可在本地运行的模拟练习。
+
+[安装指南](docs/installation.md) · [15 条调用提示词](docs/prompts.md) · [全部源码](skills/)
+
+## 按研究任务下载
+
+| 研究任务 | 主要用途 | 安装包 | 源码 |
+| --- | --- | --- | --- |
+| 内生性处理 | 排查遗漏变量、反向因果和选择偏误，评估识别策略 | [endo-review.zip](packages/endo-review.zip?raw=true) | [查看](skills/endo-review/) |
+| 工具变量构造 | 从分配规则、同组留一、分组启动和份额冲击构造候选工具 | [iv-builder.zip](packages/iv-builder.zip?raw=true) | [查看](skills/iv-builder/) |
+| 稳健性检验 | 按研究设计挑选 15 类检验，附 8 类分期 DID 检验演示 | [did-robustness.zip](packages/did-robustness.zip?raw=true) | [查看](skills/did-robustness/) |
+| 异质性分析 | 比较组间差异、连续交互、多重检验和样本外探索 | [heterogeneity-check.zip](packages/heterogeneity-check.zip?raw=true) | [查看](skills/heterogeneity-check/) |
+| 机制检验 | 按理论预测选择交互项、分步检验或多机制互控 | [mechanism-check.zip](packages/mechanism-check.zip?raw=true) | [查看](skills/mechanism-check/) |
+
+## 快速开始
+
+**WorkBuddy**　从上表下载单个 ZIP，在「专家·技能·连接器」→「技能」→「添加技能」→「上传技能」中导入，在「已安装」中确认启用。
+
+**Codex**　把 `skills/` 下所需的完整技能文件夹复制到项目的 `.agents/skills/` 下。例如，内生性工具的入口应为 `.agents/skills/endo-review/SKILL.md`。新建会话后输入 `$endo-review` 调用。
+
+**首次试跑**　安装内生性工具后，选一个空的练习文件夹，复制下方提示词。
+
+> 调用 endo-review，用自带的 did.csv 和 check_design.py 运行两组两期练习，报告各组人数、前后均值和变化之差。说明这些数据能否检验政策前趋势。无法运行时请说明原因。
+
+## 运行环境与适用范围
+
+| 内置练习 | 本机依赖 |
+| --- | --- |
+| endo-review、iv-builder | Python 3.9 及以上，仅用标准库 |
+| did-robustness | Python 3.10 及以上，NumPy、pandas、SciPy |
+| heterogeneity-check | Python 3.10 及以上，NumPy、SciPy |
+| mechanism-check | Stata 16 及以上 |
+
+每个安装包的根目录都有 `SKILL.md`。脚本位于 `scripts/`，方法和运行说明位于 `references/`。示例使用模拟数据，机制检验示例在运行时生成数据。
+
+真实项目请先核对变量时间、样本、固定效应和聚类层级。分期 DID 演示仅适用于一次进入且不退出的二元处理，异质性演示采用独立个体样本。请根据实际研究设计调整程序，并在提交前复核日志与估计结果。仅在获准的环境中使用脱敏材料。

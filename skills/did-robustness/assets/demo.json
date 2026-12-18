@@ -1,0 +1,20 @@
+{
+  "id": "firm",
+  "time": "year",
+  "first": "first_year",
+  "status": "treated",
+  "outcome": "patents",
+  "cluster": "city",
+  "higher": "region",
+  "controls": [
+    "pre_size"
+  ],
+  "extra": [
+    "pre_rd"
+  ],
+  "clean": "clean_control",
+  "verified": "date_ok",
+  "composition": "staff",
+  "absorbing": true,
+  "no_anticipation": true
+}
