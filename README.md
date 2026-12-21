@@ -1,8 +1,8 @@
 # 社科之家 · 实证研究 Skills
 
-面向经管和社会科学实证研究的 6 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件。
+面向经管和社会科学实证研究的 7 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据。
 
-[安装指南](docs/installation.md) · [18 条调用提示词](docs/prompts.md) · [全部源码](skills/)
+[安装指南](docs/installation.md) · [21 条调用提示词](docs/prompts.md) · [全部源码](skills/)
 
 ## 按研究任务下载
 
@@ -14,6 +14,7 @@
 | 异质性分析 | 比较组间差异、连续交互、多重检验和样本外探索 | [heterogeneity-check.zip](packages/heterogeneity-check.zip?raw=true) | [查看](skills/heterogeneity-check/) |
 | 机制检验 | 按理论预测选择交互项、分步检验或多机制互控 | [mechanism-check.zip](packages/mechanism-check.zip?raw=true) | [查看](skills/mechanism-check/) |
 | 模糊 DID | 复算《中国工业经济》表 3，核对 2SLS、三种 Wald 估计和两种聚类 | [fuzzy-did.zip](packages/fuzzy-did.zip?raw=true) | [查看](skills/fuzzy-did/) |
+| 多期 DID 平行趋势 | 复核事件窗口、事前联合检验、分组安慰剂与 HonestDiD 敏感性 | [did-pretrends.zip](packages/did-pretrends.zip?raw=true) | [查看](skills/did-pretrends/) |
 
 ## 快速开始
 
@@ -34,6 +35,7 @@
 | heterogeneity-check | Python 3.10 及以上，NumPy、SciPy |
 | mechanism-check | Stata 16 及以上 |
 | fuzzy-did | Stata 17 及以上、SSC fuzzydid，逐项核对另需 Python 3.9 及以上 |
+| did-pretrends | Stata 17 及以上，基础脚本仅用内置命令，扩展命令见[公开练习](skills/did-pretrends/references/castle.md) |
 
 每个安装包的根目录都有 `SKILL.md`。脚本位于 `scripts/`，方法和运行说明位于 `references/`。机制检验示例在运行时生成数据。复算模糊 DID 须另取[期刊附件](skills/fuzzy-did/references/table3.md)，安装包不含作者数据和程序。
 
