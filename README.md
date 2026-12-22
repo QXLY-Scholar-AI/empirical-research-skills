@@ -1,8 +1,8 @@
 # 社科之家 · 实证研究 Skills
 
-面向经管和社会科学实证研究的 7 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据。
+面向经管和社会科学实证研究的 8 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据，Stata 回归表练习使用内置示例。
 
-[安装指南](docs/installation.md) · [21 条调用提示词](docs/prompts.md) · [全部源码](skills/)
+[安装指南](docs/installation.md) · [24 条调用提示词](docs/prompts.md) · [全部源码](skills/)
 
 ## 按研究任务下载
 
@@ -15,6 +15,7 @@
 | 机制检验 | 按理论预测选择交互项、分步检验或多机制互控 | [mechanism-check.zip](packages/mechanism-check.zip?raw=true) | [查看](skills/mechanism-check/) |
 | 模糊 DID | 复算《中国工业经济》表 3，核对 2SLS、三种 Wald 估计和两种聚类 | [fuzzy-did.zip](packages/fuzzy-did.zip?raw=true) | [查看](skills/fuzzy-did/) |
 | 多期 DID 平行趋势 | 复核事件窗口、事前联合检验、分组安慰剂与 HonestDiD 敏感性 | [did-pretrends.zip](packages/did-pretrends.zip?raw=true) | [查看](skills/did-pretrends/) |
+| 从数据到回归表 | 核查共同样本、对比三列回归、导出 Excel 并逐格复核 | [stata-regtable.zip](packages/stata-regtable.zip?raw=true) | [查看](skills/stata-regtable/) |
 
 ## 快速开始
 
@@ -36,6 +37,7 @@
 | mechanism-check | Stata 16 及以上 |
 | fuzzy-did | Stata 17 及以上、SSC fuzzydid，逐项核对另需 Python 3.9 及以上 |
 | did-pretrends | Stata 17 及以上，基础脚本仅用内置命令，扩展命令见[公开练习](skills/did-pretrends/references/castle.md) |
+| stata-regtable | Stata 17 及以上，直接运行无需扩展命令。[连接与运行指南](skills/stata-regtable/references/guide.md) |
 
 每个安装包的根目录都有 `SKILL.md`。脚本位于 `scripts/`，方法和运行说明位于 `references/`。机制检验示例在运行时生成数据。复算模糊 DID 须另取[期刊附件](skills/fuzzy-did/references/table3.md)，安装包不含作者数据和程序。
 

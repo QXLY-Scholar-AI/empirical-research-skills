@@ -1,7 +1,7 @@
-# 社科之家｜实证分析 7 款 Skill
+# 社科之家｜实证分析 8 款 Skill
 安装与使用说明
 
-在仓库的 packages 目录中选择需要的安装包。按需选一个就能用，7 款之间没有安装顺序要求。
+在仓库的 packages 目录中选择需要的安装包。按需选一个就能用，8 款之间没有安装顺序要求。
 
 ## 一、按研究问题选包
 
@@ -26,6 +26,9 @@
 ### 07  多期 DID 平行趋势  ·  did-pretrends.zip
 检查各期有多少实施单位和批次，比较窗口内外的事前联合检验，按需运行插补、分组安慰剂和敏感性分析。详见[公开数据与脚本说明](../skills/did-pretrends/references/castle.md)。
 
+### 08  从数据到回归表  ·  stata-regtable.zip
+比较加入控制变量前后的样本与系数。用 Stata 导出 Excel，再回读检查数值及空白位置。见[操作与连接指南](../skills/stata-regtable/references/guide.md)。
+
 ## 二、安装方法
 
 ### WorkBuddy
@@ -38,7 +41,7 @@
 
 打开 docs/prompts.md，找到对应技能，复制第一条到新任务。只想选方法或审阅论文时，直接从第二条开始。先把【】内的内容替换为自己的变量和研究问题。
 
-试跑请用空文件夹。前五款使用模拟材料，第六款须另取期刊公开的匿名数据，第七款须另取公开教学文件 castle.dta。示例需要以下本机环境，软件和依赖不含在压缩包里。
+试跑请用空文件夹。前五款使用模拟材料，第六款须另取期刊公开的匿名数据，第七款须另取公开教学文件 castle.dta，第八款使用 Stata 自带的 auto 和 nlsw88。示例需要以下本机环境，软件和依赖不含在压缩包里。
 
 - endo-review、iv-builder    Python 3.9 及以上，使用标准库
 - did-robustness    Python 3.10 及以上，另需 NumPy、pandas、SciPy
@@ -46,5 +49,7 @@
 - mechanism-check    Stata 16 及以上
 - fuzzy-did    Stata 17 及以上和 SSC fuzzydid，逐项核对另需 Python 3.9 及以上标准库
 - did-pretrends    Stata 17 及以上，扩展练习另需 did_imputation、did_multiplegt_dyn、honestdid 及其依赖
+
+- stata-regtable    Stata 17 及以上。可选用 MCP-for-Stata 连接本机 Stata。
 
 只做方法建议或审稿，可先提供研究假设、变量说明和已有结果。涉及实际估计时，再准备脱敏数据、基准代码和结果表，核对软件权限、识别假设及运行日志。不得将教学数据的结果作为论文结论。
