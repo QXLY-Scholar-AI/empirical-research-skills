@@ -31,7 +31,7 @@
 
 ### 09  经管实证方法选择与统计  ·  empirical-method-map.zip
 
-按结果类型与识别条件选方法。批量统计先用 scan 标记候选，人工复核后用 count 汇总。包内只附虚构练习，见 references/screen.md。
+按结果类型与识别条件选方法。批量统计先用 scan 标记候选，人工复核后用 count 汇总。需限定经管五刊时，两步均加 --five。包内只附虚构练习，见 references/screen.md。
 
 ## 二、安装方法
 

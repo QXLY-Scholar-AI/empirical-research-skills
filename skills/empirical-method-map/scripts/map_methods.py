@@ -6,6 +6,12 @@ from itertools import combinations
 
 # 只生成候选。设计、估计、数据处理与后续分析分别标记。
 RULES = {
+ '一般均衡模型':r'一般均衡模型|可计算一般均衡|(?<![a-z])(?:dsge|cge)(?![a-z])',
+ '聚束分析':r'聚束分析|聚束估计|集束分析|bunching',
+ '主成分分析':r'主成分分析|主成分法|(?<![a-z])pca(?![a-z])',
+ '随机前沿分析':r'随机前沿|(?<![a-z])sfa(?![a-z])',
+ '结构估计':r'结构式估计|结构估计|结构模型估计',
+ '混频建模':r'混频|(?<![a-z])midas(?![a-z])',
  '双重差分':r'双重差分|双差分|倍差法|双重差异法|差分中的差分|(?<![a-z])(?:psm[- ]?|s|cs)?did(?![a-z])',
  '三重差分':r'三重差分|(?<![a-z])ddd(?![a-z])',
  '断点回归':r'断点回归|回归断点|断点设计|回归不连续|(?<![a-z])(?:f|s)?rdd(?![a-z])',
@@ -57,8 +63,25 @@ def write(f,cols,items):
   w.writerow(cols)
   for row in items:
    w.writerow(["'"+x if isinstance(x,str) and x.lstrip().startswith(('=','+','-','@')) else x for x in row])
-def scan(src,out):
+FIVE=('经济研究','管理世界','中国工业经济','世界经济','数量经济技术经济研究')
+def scope(src,five):
  rows=read(src)
+ if not five:return rows
+ aliases={t:t for t in FIVE}
+ aliases.update({'中工':FIVE[2],'数技经':FIVE[4]})
+ items=[];seen=set()
+ for r in rows:
+  name=norm(r['期刊'])
+  if name.startswith('《') and name.endswith('》'):name=name[1:-1]
+  if name not in aliases:continue
+  r['期刊']=aliases[name];seen.add(r['期刊']);items.append(r)
+ print('五刊范围内',len(items),'条，范围外',len(rows)-len(items),'条')
+ missing=[x for x in FIVE if x not in seen]
+ if missing:print('未取得记录的期刊', '、'.join(missing))
+ if not items:raise ValueError('没有五刊记录，请核对刊名')
+ return items
+def scan(src,out,five=False):
+ rows=scope(src,five)
  seen={};data=[]
  for n,r in enumerate(rows,1):
   if not norm(r['期刊']) or not norm(r['题名']):raise ValueError(f'第{n}条缺少刊名或题名')
@@ -72,8 +95,8 @@ def scan(src,out):
   hits=tags(r['题名']+'。'+a)
   data.append([num,r['期刊'],r['题名'],r.get('来源',''),dup,'有摘要' if norm(a) else '缺摘要','|'.join(hits),'','',''])
  write(out,['编号','期刊','题名','来源','疑似重复编号','材料','候选','决定','确认标签','依据'],data)
-def count(src,folder):
- rows=read(src);seen=set();chosen=set();by={};pairs=Counter();cnt=Counter()
+def count(src,folder,five=False):
+ rows=scope(src,five);seen=set();chosen=set();by={};pairs=Counter();cnt=Counter()
  for r in rows:
   key=r['编号'];j=r['期刊'];d=r['决定']
   if not key or key in seen or not norm(j) or not norm(r['题名']):raise ValueError('缺项或编号重复 '+key)
@@ -96,4 +119,5 @@ def count(src,folder):
  print(len(rows),'条记录，纳入',total,'篇，待核',sum(x[2] for x in by.values()),'条')
 if __name__=='__main__':
  ap=argparse.ArgumentParser();ap.add_argument('mode',choices=['scan','count']);ap.add_argument('src');ap.add_argument('out')
- opt=ap.parse_args();(scan if opt.mode=='scan' else count)(opt.src,opt.out)
+ ap.add_argument('--five',action='store_true',help='仅统计指定经管五刊，列出缺刊和范围外条数')
+ opt=ap.parse_args();(scan if opt.mode=='scan' else count)(opt.src,opt.out,opt.five)

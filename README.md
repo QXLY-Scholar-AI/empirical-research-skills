@@ -16,7 +16,7 @@
 | 模糊 DID | 复算《中国工业经济》表 3，核对 2SLS、三种 Wald 估计和两种聚类 | [fuzzy-did.zip](packages/fuzzy-did.zip?raw=true) | [查看](skills/fuzzy-did/) |
 | 多期 DID 平行趋势 | 复核事件窗口、事前联合检验、分组安慰剂与 HonestDiD 敏感性 | [did-pretrends.zip](packages/did-pretrends.zip?raw=true) | [查看](skills/did-pretrends/) |
 | 从数据到回归表 | 核查共同样本、对比三列回归、导出 Excel 并逐格复核 | [stata-regtable.zip](packages/stata-regtable.zip?raw=true) | [查看](skills/stata-regtable/) |
-| 经管实证方法选择与统计 | 按研究问题选择模型，复核论文方法，逐刊统计篇数与共现 | [empirical-method-map.zip](packages/empirical-method-map.zip?raw=true) | [查看](skills/empirical-method-map/) |
+| 经管实证方法选择与统计 | 选择实证方法，支持经管五刊筛选、逐刊统计和方法共现 | [empirical-method-map.zip](packages/empirical-method-map.zip?raw=true) | [查看](skills/empirical-method-map/) |
 
 ## 快速开始
 
