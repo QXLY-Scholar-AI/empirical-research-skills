@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stata 回归表逐列解读"
+  short_description: "从 Stata 输出读懂系数和统计推断，核算区间并检查因果措辞"
+  default_prompt: "用 $stata-readtable 逐列解释我的回归表，并核对单位、置信区间和论文表述。"
