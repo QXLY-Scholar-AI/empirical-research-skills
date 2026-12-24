@@ -1,4 +1,0 @@
-method_id,method,result_id,result,source,finding_id,finding,limit
-M1,同一时段五日求和,R1,18至22时由600降至500人次,library.csv 第2至6行 B及C列,F1,原开放时段记录减少,不知道哪些人改了时间
-M2,统计延长时段,R2,22至23时共120人次,library.csv 第2至6行 D列,F2,延长时段有人入馆,不能识别独立读者
-M3,比较各周完整晚间开放时段,R3,600与620相差20人次,library.csv 第2至6行 B列对C与D之和,F3,整晚差额小于延长时段的记录数,前后比较不能识别政策效应
