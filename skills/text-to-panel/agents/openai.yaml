@@ -1,0 +1,4 @@
+interface:
+  display_name: "经管文本指标构造"
+  short_description: "从年报等文本中定位证据、区分行动与计划并汇总企业年度面板指标"
+  default_prompt: "用 $text-to-panel 从年报提取可核查的行动披露并汇总成公司年度指标。"
