@@ -1,8 +1,8 @@
 # 社科之家 · 实证研究 Skills
 
-面向经管和社会科学实证研究的 14 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据，Stata 回归表练习使用内置示例。方法选择与文献统计附六条虚构书目。工具变量排他性分析支持表格核算和模拟练习。文本指标构造附虚构年报段落和参考标签。标准误选择附四组 Stata 模拟练习。
+面向经管和社会科学实证研究的 15 款独立技能，覆盖科研选题、研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据，Stata 回归表练习使用内置示例。方法选择与文献统计附六条虚构书目。工具变量排他性分析支持表格核算和模拟练习。文本指标构造附虚构年报段落和参考标签。标准误选择附四组 Stata 模拟练习。
 
-[安装指南](docs/installation.md) · [42 条调用提示词](docs/prompts.md) · [全部源码](skills/)
+[安装指南](docs/installation.md) · [45 条调用提示词](docs/prompts.md) · [全部源码](skills/)
 
 ## 按研究任务下载
 
@@ -22,6 +22,7 @@
 | 标准误选择与复核 | 检查组内、时间及空间相关，核对 Stata 推断和表注 | [se-choice.zip](packages/se-choice.zip?raw=true) | [查看](skills/se-choice/) |
 | Stata 回归表逐列解读 | 读系数与区间，复核显著性和论文表述 | [stata-readtable.zip](packages/stata-readtable.zip?raw=true) | [查看](skills/stata-readtable/) |
 | 经管科研绘图 | 连接 RStudio，绘制并复核分组趋势图，导出彩色和黑白版 | [econ-r-plot.zip](packages/econ-r-plot.zip?raw=true) | [查看](skills/econ-r-plot/) |
+| 科研选题四步法 | 从日常观察提炼研究问题，核对替代解释、对照和可用资料 | [research-question.zip](packages/research-question.zip?raw=true) | [查看](skills/research-question/) |
 
 ## 快速开始
 
@@ -50,6 +51,7 @@
 | se-choice | Stata 17 及以上，学校与时间序列基础练习使用内置命令，扩展依赖见[运行指南](skills/se-choice/references/guide.md) |
 | stata-readtable | 读表无需额外软件。汽车例子用 Stata 17，单行复算用 Python 3.10+ 和 SciPy。见[解读指南](skills/stata-readtable/references/guide.md) |
 | econ-r-plot | 绘图需要支持 Cairo 的 R 和中文字体。连接 RStudio 另需 btw、mcptools、jsonlite、rstudioapi。见[练习步骤](skills/econ-r-plot/references/guide.md) |
+| research-question | 选题推演无需额外软件。用浏览器打开[离线练习表](skills/research-question/assets/worksheet.html)，核查外部文献时需联网或提供原文。 |
 
 每个安装包的根目录都有 `SKILL.md`。脚本位于 `scripts/`，方法和运行说明位于 `references/`。机制检验示例在运行时生成数据。复算模糊 DID 须另取[期刊附件](skills/fuzzy-did/references/table3.md)，安装包不含作者数据和程序。
 
