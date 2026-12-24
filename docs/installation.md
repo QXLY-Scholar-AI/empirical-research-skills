@@ -1,7 +1,7 @@
-# 社科之家｜实证分析 13 款 Skill
+# 社科之家｜实证分析 14 款 Skill
 安装与使用说明
 
-在仓库的 packages 目录中选择需要的安装包。按需选一个就能用，13 款之间没有安装顺序要求。
+在仓库的 packages 目录中选择需要的安装包。按需选一个就能用，14 款之间没有安装顺序要求。
 
 ## 一、按研究问题选包
 
@@ -49,6 +49,10 @@
 
 逐列解释回归表，核对单位、p 值与区间，检查结果段的措辞。
 
+### 14  经管科研绘图  ·  econ-r-plot.zip
+
+用公开的县级就业数据练习分组、基期换算和黑白改图。安装包不含数据。
+
 ## 二、安装方法
 
 ### WorkBuddy
@@ -76,5 +80,6 @@
 - text-to-panel    Python 3.10 及以上标准库。PDF 识别与段落整理需另行完成。
 - se-choice    Stata 17 及以上。自助检验可选 boottest，面板练习使用 ftools、reghdfe、xtscc，空间练习使用 ranktest、ivreg2、hdfe、acreg。
 - stata-readtable    读表无需额外软件。练习用 Stata 17，单行复算脚本用 Python 3.10 及以上和 SciPy。
+- econ-r-plot    R、Cairo 和中文字体。连接 RStudio 的依赖和会话检查见[说明](../skills/econ-r-plot/references/guide.md)。
 
 只做方法建议或审稿，可先提供研究假设、变量说明和已有结果。涉及实际估计时，再准备脱敏数据、基准代码和结果表，核对软件权限、识别假设及运行日志。不得将教学数据的结果作为论文结论。
