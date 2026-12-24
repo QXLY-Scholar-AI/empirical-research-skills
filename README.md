@@ -1,8 +1,8 @@
 # 社科之家 · 实证研究 Skills
 
-面向经管和社会科学实证研究的 11 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据，Stata 回归表练习使用内置示例。方法选择与文献统计附六条虚构书目。工具变量排他性分析支持表格核算和模拟练习。文本指标构造附虚构年报段落和参考标签。
+面向经管和社会科学实证研究的 12 款独立技能，覆盖研究设计、估计结果复核和论文写作。前五款提供模拟练习，模糊 DID 使用期刊公开附件，多期 DID 平行趋势使用公开教学数据，Stata 回归表练习使用内置示例。方法选择与文献统计附六条虚构书目。工具变量排他性分析支持表格核算和模拟练习。文本指标构造附虚构年报段落和参考标签。标准误选择附四组 Stata 模拟练习。
 
-[安装指南](docs/installation.md) · [33 条调用提示词](docs/prompts.md) · [全部源码](skills/)
+[安装指南](docs/installation.md) · [36 条调用提示词](docs/prompts.md) · [全部源码](skills/)
 
 ## 按研究任务下载
 
@@ -19,6 +19,7 @@
 | 经管实证方法选择与统计 | 选择实证方法，支持经管五刊筛选、逐刊统计和方法共现 | [empirical-method-map.zip](packages/empirical-method-map.zip?raw=true) | [查看](skills/empirical-method-map/) |
 | 工具变量排他性敏感性分析 | 复核直接效应范围、置信区间并集及审稿回复 | [conley-uci.zip](packages/conley-uci.zip?raw=true) | [查看](skills/conley-uci/) |
 | 经管文本指标构造 | 提取年报证据，区分计划和行动，汇总企业年度指标 | [text-to-panel.zip](packages/text-to-panel.zip?raw=true) | [查看](skills/text-to-panel/) |
+| 标准误选择与复核 | 检查组内、时间及空间相关，核对 Stata 推断和表注 | [se-choice.zip](packages/se-choice.zip?raw=true) | [查看](skills/se-choice/) |
 
 ## 快速开始
 
@@ -44,6 +45,7 @@
 | empirical-method-map | Python 3.9 及以上标准库，单篇解读和选方法无需运行脚本。详见[统计步骤](skills/empirical-method-map/references/screen.md) |
 | conley-uci | Python 3.10 及以上。表格核算仅需标准库，模拟和数据估计另需 NumPy、SciPy。见[推断口径](skills/conley-uci/references/guide.md) |
 | text-to-panel | Python 3.10 及以上标准库。输入为清洗后的段落 CSV，模型负责判读，见[指标口径](skills/text-to-panel/references/guide.md) |
+| se-choice | Stata 17 及以上，学校与时间序列基础练习使用内置命令，扩展依赖见[运行指南](skills/se-choice/references/guide.md) |
 
 每个安装包的根目录都有 `SKILL.md`。脚本位于 `scripts/`，方法和运行说明位于 `references/`。机制检验示例在运行时生成数据。复算模糊 DID 须另取[期刊附件](skills/fuzzy-did/references/table3.md)，安装包不含作者数据和程序。
 

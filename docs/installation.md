@@ -1,7 +1,7 @@
-# 社科之家｜实证分析 11 款 Skill
+# 社科之家｜实证分析 12 款 Skill
 安装与使用说明
 
-在仓库的 packages 目录中选择需要的安装包。按需选一个就能用，11 款之间没有安装顺序要求。
+在仓库的 packages 目录中选择需要的安装包。按需选一个就能用，12 款之间没有安装顺序要求。
 
 ## 一、按研究问题选包
 
@@ -41,6 +41,10 @@
 
 从中文段落中检索主题句，保留证据，区分行动和计划，汇总企业年度指标。运行 demo 可核对分母及缺失值。
 
+### 12  标准误选择与复核  ·  se-choice.zip
+
+用学校、月度序列、城市面板和模拟坐标练习选择标准误。核对组数、样本、带宽、推断警告与论文表注。详见 references/guide.md。
+
 ## 二、安装方法
 
 ### WorkBuddy
@@ -66,5 +70,6 @@
 - empirical-method-map    Python 3.9 及以上标准库，仅批量计数需要。
 - conley-uci    Python 3.10 及以上，points 只用标准库，demo 和 data 另需 NumPy、SciPy。
 - text-to-panel    Python 3.10 及以上标准库。PDF 识别与段落整理需另行完成。
+- se-choice    Stata 17 及以上。自助检验可选 boottest，面板练习使用 ftools、reghdfe、xtscc，空间练习使用 ranktest、ivreg2、hdfe、acreg。
 
 只做方法建议或审稿，可先提供研究假设、变量说明和已有结果。涉及实际估计时，再准备脱敏数据、基准代码和结果表，核对软件权限、识别假设及运行日志。不得将教学数据的结果作为论文结论。

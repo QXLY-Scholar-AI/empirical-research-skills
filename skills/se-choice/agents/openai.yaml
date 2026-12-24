@@ -1,0 +1,4 @@
+interface:
+  display_name: "实证研究标准误选择"
+  short_description: "判断组内、时间与空间相关，选择标准误，核对 Stata 估计样本与推断"
+  default_prompt: "用 $se-choice 复核标准误的设定及 Stata 结果。"
